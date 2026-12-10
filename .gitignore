@@ -1,0 +1,29 @@
+# Build artifacts
+*.o
+*.a
+
+# Binaries
+src/nnsd/nnsd
+src/utils/*.o
+src/lib/**/*.o
+
+# CMake build
+cmake-build-debug/
+CMakeLists.txt.user
+
+# IDE
+.idea/
+
+# Editor backups
+*~
+*.c~
+*.h~
+
+/build-benchmark/
+/benchmarks/results/
+
+/.venv-validation/
+
+/build/
+/build-release/
+__pycache__/
